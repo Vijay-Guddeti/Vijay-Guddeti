@@ -33,3 +33,18 @@ It demonstrates practical implementation of **deep learning / NLP / RL / GNN / F
 git clone https://github.com/yourusername/yourrepo.git
 cd yourrepo
 pip install -r requirements.txt
+▶️ Usage
+Train the model
+
+python src/train.py --config configs/default.yaml
+
+## 🔧 Run inference****
+python src/inference.py --input sample_input.json
+
+🧬 Model Architecture
+Input → Encoder → Latent Space → Decoder → Output
+
+State → Policy Network → Action → Environment → Reward
+
+Node Features → Message Passing → Aggregation → Classification
+
